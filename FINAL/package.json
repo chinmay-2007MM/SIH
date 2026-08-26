@@ -1,0 +1,19 @@
+{
+  "name": "railsync",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "tsc -b && vite build", "preview": "vite preview" },
+  "dependencies": {
+    "@types/leaflet": "^1.9.21",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.475.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-leaflet": "^5.0.0",
+    "recharts": "^2.15.1"
+  },
+  "devDependencies": { "@vitejs/plugin-react": "^4.4.1", "typescript": "~5.7.2", "vite": "^6.1.0" }
+}
